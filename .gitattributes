@@ -1,0 +1,9 @@
+# Store text files with LF endings so scripts work inside Linux containers
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
